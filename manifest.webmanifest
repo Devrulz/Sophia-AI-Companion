@@ -1,0 +1,9 @@
+{
+  "name": "Sophia AI Companion",
+  "short_name": "Sophia",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#100e16",
+  "theme_color": "#17131f",
+  "description": "A personalized AI companion app"
+}
